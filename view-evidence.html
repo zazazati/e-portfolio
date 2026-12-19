@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidence Viewer</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .viewer-wrap {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            background: #ffffff;
+            color: #1e293b;
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-decoration: none;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        .back-btn:hover {
+            background: #f1f5f9;
+        }
+        .viewer-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+        }
+        .viewer-card img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="viewer-wrap">
+        <button type="button" class="back-btn" onclick="goBack()">← Back</button>
+
+        <div class="viewer-card">
+            <img id="evidenceImg" src="" alt="Supporting Evidence">
+        </div>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const imgPath = params.get("img");
+        const title = params.get("title") || "Supporting Evidence";
+
+        document.title = title;
+        const imgEl = document.getElementById("evidenceImg");
+        if (imgPath) {
+            imgEl.src = imgPath;
+            imgEl.alt = title;
+        }
+
+        function goBack() {
+            if (window.history.length > 1) {
+                window.history.back();
+            } else {
+                window.location.href = "evidence.html";
+            }
+        }
+    </script>
+
+</body>
+</html>

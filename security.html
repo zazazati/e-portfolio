@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Network Security | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="career.html">Career</a>
+        <a href="security.html" aria-current="page">Network Security</a>
+        <a href="skills.html">Skills</a>
+    </div>
+</nav>
+
+<!-- PAGE HEADING -->
+<header class="page-heading">
+    <span class="eyebrow">SECTION C</span>
+    <h1>Network Security in My Career</h1>
+    <p>
+        How network security applies to my selected career as a
+        Secure Software Developer.
+    </p>
+</header>
+
+<main>
+
+<!-- WHY IT MATTERS -->
+<section class="content-section">
+    <h2>Why Network Security Matters to a Secure Software Developer</h2>
+    <p>
+        Software is rarely used in isolation. Modern applications communicate
+        with servers, databases, APIs, third-party services and end-user devices
+        over networks. This means that a software developer cannot focus only on
+        features and functionality &mdash; they must also understand how data
+        travels, who can access it, and how to protect it from attacks in transit.
+    </p>
+    <p>
+        In my selected career, network security is not a separate task handled
+        by another team. It is part of everyday development: writing secure code,
+        protecting communication channels, validating input, securing APIs and
+        managing authentication and access control.
+    </p>
+
+    <div class="highlight-panel">
+        <h3>Key idea</h3>
+        <p>
+            A secure application assumes that the network is hostile. Every
+            request coming from a user, a browser, an API or a server should be
+            treated as potentially untrusted until it is verified, validated and
+            authorised.
+        </p>
+    </div>
+</section>
+
+<!-- SIX SECURITY AREAS -->
+<section class="content-section">
+    <h2>Network Security Responsibilities in the Role</h2>
+    <p>
+        The six areas below show where network security is relevant to a
+        Secure Software Developer, with a short example of how each one appears
+        in real development work.
+    </p>
+
+    <div class="responsibility-list">
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">01</span>
+            <div><br>
+                <h3>Secure Coding</h3>
+                <p>
+                    Writing code that follows secure development practices and
+                    reduces common vulnerabilities. This includes input
+                    validation, safe error handling and avoiding unsafe
+                    functions that can be exploited by attackers.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Sanitising all user input before it
+                    is passed to a database query to prevent SQL injection.
+                </p>
+            </>
+        </div>
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">02</span>
+            <div><br>
+                <h3>Authentication</h3>
+                <p>
+                    Verifying the identity of users, devices or services before
+                    granting access to application resources. This includes
+                    login systems, password storage, session handling and
+                    multi-factor authentication.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Storing passwords as salted hashes
+                    and requiring a second factor for sensitive actions.
+                </p>
+            </div>
+        </div>
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">03</span>
+            <div><br>
+                <h3>API Security</h3>
+                <p>
+                    Protecting application programming interfaces through
+                    authentication, input validation, rate limiting, access
+                    control and secure request handling. APIs are a common
+                    target for attackers because they expose application logic
+                    directly.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Using token-based authentication
+                    for APIs and rejecting requests that do not contain a valid
+                    access token.
+                </p>
+            </div>
+        </div>
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">04</span>
+            <div><br>
+                <h3>Data Protection</h3>
+                <p>
+                    Protecting sensitive information such as passwords, personal
+                    details and payment data using encryption, secure storage
+                    and careful handling in code and logs.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Encrypting sensitive data at rest
+                    and avoiding logging passwords or tokens to console output.
+                </p>
+            </div>
+        </div>
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">05</span>
+            <div><br>
+                <h3>Application Vulnerabilities</h3>
+                <p>
+                    Identifying and fixing weaknesses such as injection flaws,
+                    broken access controls, insecure defaults and misconfigurations.
+                    Developers should understand common vulnerability categories
+                    such as the OWASP Top 10.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Reviewing a login feature to ensure
+                    one user cannot access another user's account data.
+                </p>
+            </div>
+        </div>
+
+        <div class="responsibility-item security-topic">
+            <span class="topic-number">06</span>
+            <div><br>
+                <h3>Secure Communication</h3>
+                <p>
+                    Using encrypted protocols such as HTTPS and TLS so that
+                    data exchanged between the user, application and server
+                    cannot be read or modified by an attacker on the network.
+                </p>
+                <p class="topic-example">
+                    <strong>Example:</strong> Enforcing HTTPS and rejecting
+                    plain HTTP connections to prevent interception of session
+                    cookies.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONNECTING TO ACADEMIC BACKGROUND -->
+<section class="content-section">
+    <h2>How This Connects to My Academic Background</h2>
+    <p>
+        My Bachelor of Computer Science (Software Development) at Universiti
+        Sultan Zainal Abidin gives me a foundation in programming, databases,
+        software design and web development. The next step is to build on that
+        foundation by adding security knowledge &mdash; secure coding, API
+        security, authentication and secure network communication.
+    </p>
+
+    <div class="card-grid">
+        <div class="info-card">
+            <h3>Current Knowledge</h3>
+            <ul>
+                <li>Programming fundamentals</li>
+                <li>Web development (HTML, CSS, JavaScript)</li>
+                <li>Database basics and SQL</li>
+                <li>Software design principles</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>Security Knowledge to Develop</h3>
+            <ul>
+                <li>Secure coding practices</li>
+                <li>OWASP Top 10 awareness</li>
+                <li>Authentication and access control</li>
+                <li>HTTPS, TLS and API security</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>Where to Practise</h3>
+            <ul>
+                <li>University coursework and projects</li>
+                <li>Personal projects with security review</li>
+                <li>Online labs such as TryHackMe or Hack The Box</li>
+                <li>Open-source contribution</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- NEXT PAGE LINK -->
+<section class="content-section">
+    <h2>Continue Exploring</h2>
+    <div class="page-actions">
+        <a href="career.html" class="btn btn-secondary">← Back to Career</a>
+        <a href="future.html" class="btn">Next: Future Prospects →</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+        <p>BTAL24081504 NUR IZZATI BINTI ZAHRUL | Individual E-Portfolio</p>
+    </footer>
+
+</body>
+</html>

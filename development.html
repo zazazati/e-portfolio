@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Development Plan | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        /* Responsive table wrapper */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 25px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(48, 53, 44, .05);
+        }
+        .plan-table {
+            width: 100%;
+            min-width: 850px;
+            border-collapse: collapse;
+            background: var(--white);
+        }
+        .plan-table th {
+            background: var(--olive);
+            color: var(--white);
+            padding: 15px;
+            text-align: left;
+        }
+        .plan-table td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        .plan-table tr:nth-child(even) {
+            background: var(--cream-deep);
+        }
+        .plan-table strong {
+            color: var(--olive-dark);
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="career.html">Career</a>
+        <a href="security.html">Network Security</a>
+        <a href="future.html">Future Prospects</a>
+        <a href="skills.html">Skills</a>
+        <a href="development.html" aria-current="page">Development Plan</a>
+    </div>
+</nav>
+
+<!-- PAGE HEADING -->
+<header class="page-heading">
+    <span class="eyebrow">SECTION F</span>
+    <h1>My Personal Career Development Plan</h1>
+    <p>
+        A realistic, step-by-step plan to bridge my competency gaps and prepare
+        for a career as a Secure Software Developer.
+    </p>
+</header>
+
+<main>
+
+<!-- INTRODUCTION -->
+<section class="content-section">
+    <h2>Planning for the Future</h2>
+    <p>
+        In the previous section, I identified that my biggest gaps are in
+        <strong>Basic Networking</strong>, <strong>Database Security</strong>, and
+        applying secure practices to my <strong>Software Development</strong>.
+        To close these gaps, I have created a realistic development plan that
+        spans the next 12 months.
+    </p>
+    <p>
+        My plan includes learning activities, practical experience, and
+        certifications. It is designed to be achievable alongside my university
+        studies, focusing on building a strong foundation before moving to more
+        advanced security topics.
+    </p>
+</section>
+
+<!-- THE DEVELOPMENT PLAN TABLE -->
+<section class="content-section">
+    <h2>Action Plan & Timeline</h2>
+    <p>
+        The table below outlines the specific goals, actions, expected evidence,
+        and timelines for my professional development.
+    </p>
+
+    <div class="table-responsive">
+        <table class="plan-table">
+            <thead>
+                <tr>
+                    <th>Goal</th>
+                    <th>Action</th>
+                    <th>Expected Evidence</th>
+                    <th>Timeline</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Goal 1: Foundation -->
+                <tr>
+                    <td><strong>1. Improve Security Fundamentals</strong></td>
+                    <td>Complete an introductory cybersecurity course (e.g., Cisco Networking Academy or Coursera) to understand basic security concepts and the CIA triad.</td>
+                    <td>Course Certificate</td>
+                    <td>Months 1 - 3</td>
+                </tr>
+                
+                <!-- Goal 2: Network Gap -->
+                <tr>
+                    <td><strong>2. Build Basic Networking Knowledge</strong></td>
+                    <td>Study HTTP, HTTPS, and TCP/IP protocols. Complete a beginner networking module on TryHackMe to understand how data travels.</td>
+                    <td>TryHackMe Profile showing completed rooms / Study Notes</td>
+                    <td>Months 1 - 4</td>
+                </tr>
+
+                <!-- Goal 3: Secure Coding -->
+                <tr>
+                    <td><strong>3. Learn Secure Coding Practices</strong></td>
+                    <td>Study the OWASP Top 10 vulnerabilities. Learn how to implement input validation and prevent SQL injection in my code.</td>
+                    <td>Refactored code from previous coursework with security fixes</td>
+                    <td>Months 3 - 6</td>
+                </tr>
+
+                <!-- Goal 4: Database Security -->
+                <tr>
+                    <td><strong>4. Secure Database Skills</strong></td>
+                    <td>Practice using parameterized queries. Implement password hashing (e.g., bcrypt) in a personal full-stack project.</td>
+                    <td>GitHub repository showing secure database implementation</td>
+                    <td>Months 4 - 7</td>
+                </tr>
+
+                <!-- Goal 5: Certifications -->
+                <tr>
+                    <td><strong>5. Gain Industry Certification</strong></td>
+                    <td>Study for and pass an entry-level certification to prove my knowledge, such as the ISC2 Certified in Cybersecurity (CC) or CompTIA Security+.</td>
+                    <td>Official Certification / Digital Badge</td>
+                    <td>Months 6 - 12</td>
+                </tr>
+
+                <!-- Goal 6: Practical Experience & Portfolio -->
+                <tr>
+                    <td><strong>6. Build a Secure Portfolio Project</strong></td>
+                    <td>Develop a web application that includes secure authentication, API security, and data encryption. Document the security features.</td>
+                    <td>Completed GitHub Project & Portfolio entry (Supporting Evidence)</td>
+                    <td>Months 8 - 11</td>
+                </tr>
+
+                <!-- Goal 7: Professional Activities -->
+                <tr>
+                    <td><strong>7. Engage with Professional Community</strong></td>
+                    <td>Create a LinkedIn profile, connect with industry professionals, and follow cybersecurity groups. Attend a virtual or local tech event.</td>
+                    <td>LinkedIn Profile / Screenshot of event attendance</td>
+                    <td>Ongoing (Start Month 2)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- BREAKDOWN OF PLAN COMPONENTS -->
+<section class="content-section">
+    <h2>My Plan at a Glance</h2>
+    <p>To summarize the table above, my development is focused on these key areas:</p>
+
+    <div class="card-grid">
+        <div class="info-card">
+            <h3>Skills &amp; Learning</h3>
+            <ul>
+                <li><strong>Skills:</strong> Networking, secure coding, DB security.</li>
+                <li><strong>Activities:</strong> TryHackMe labs, reading OWASP docs, online courses.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>Experience &amp; Certifications</h3>
+            <ul>
+                <li><strong>Practical:</strong> Refactoring old code, building a secure full-stack project.</li>
+                <li><strong>Certifications:</strong> ISC2 CC or CompTIA Security+.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>Portfolio &amp; Professional</h3>
+            <ul>
+                <li><strong>Portfolio:</strong> Showcase secure GitHub projects and this e-Portfolio.</li>
+                <li><strong>Professional:</strong> Active LinkedIn profile, following industry trends.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- FIRST COMMITMENT CALLOUT -->
+<section class="content-section reflection-callout">
+    <h2>My First Commitment</h2>
+    <p>
+        I know that a plan is only useful if I start acting on it. My first action
+        is not waiting until the semester break &mdash; <strong>I am committed to
+        starting my introductory cybersecurity course this week.</strong> By taking
+        this first step immediately, I am building the habit of continuous learning
+        that is essential for a Secure Software Developer.
+    </p>
+</section>
+
+<!-- NEXT PAGE LINK -->
+<section class="content-section">
+    <h2>Continue Exploring</h2>
+    <div class="page-actions">
+        <a href="skills.html" class="btn btn-secondary">← Back to Skills</a>
+        <a href="reflection.html" class="btn">Next: Personal Reflection →</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+        <p>BTAL24081504 NUR IZZATI BINTI ZAHRUL | Individual E-Portfolio</p>
+    </footer>
+
+</body>
+</html>

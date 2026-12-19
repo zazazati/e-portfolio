@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills &amp; Competency Gaps | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style>
+        /* Small addition to make the wide skills table scrollable on mobile */
+        .table-responsive {
+            overflow-x: auto;
+            margin: 25px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(48, 53, 44, .05);
+        }
+        .skills-table {
+            width: 100%;
+            min-width: 800px; /* Forces scroll on small screens */
+            border-collapse: collapse;
+            background: var(--white);
+        }
+        .skills-table th {
+            background: var(--olive);
+            color: var(--white);
+            padding: 15px;
+            text-align: left;
+        }
+        .skills-table td {
+            padding: 15px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        .skills-table tr:nth-child(even) {
+            background: var(--cream-deep);
+        }
+        .gap-tag {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .gap-minor { background: #E4E7DA; color: #414B35; }
+        .gap-moderate { background: #FFF3CD; color: #856404; }
+        .gap-significant { background: #F8D7DA; color: #721C24; }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="career.html">Career</a>
+        <a href="security.html">Network Security</a>
+        <a href="future.html">Future Prospects</a>
+        <a href="skills.html" aria-current="page">Skills</a>
+    </div>
+</nav>
+
+<!-- PAGE HEADING -->
+<header class="page-heading">
+    <span class="eyebrow">SECTION E</span>
+    <h1>Transferable Skills and Competency Gaps</h1>
+    <p>
+        Evaluating my current abilities against the requirements of a Secure Software Developer.
+    </p>
+</header>
+
+<main>
+
+<!-- INTRODUCTION -->
+<section class="content-section">
+    <h2>What Are Transferable Skills?</h2>
+    <p>
+        Transferable skills are abilities I have developed through my academic background, personal projects, and daily life that can be applied directly to my future career. As a Computer Science student, many of the skills I am currently learning in my courses are highly relevant to secure software development.
+    </p>
+    <p>
+        However, to be a successful Secure Software Developer, I must also identify where my current knowledge falls short &mdash; my <strong>competency gaps</strong>. Below is an honest self-assessment comparing my current capabilities with the requirements of my selected career.
+    </p>
+</section>
+
+<!-- SKILLS TABLE -->
+<section class="content-section">
+    <h2>My Competency Matrix</h2>
+    <p>
+        The following table maps the typical requirements of a Secure Software Developer against my current capabilities. The "Evidence" column shows where my skills come from, while the "Gap" and "Improvement Needed" columns define what I must work on next.
+    </p>
+
+    <div class="table-responsive">
+        <table class="skills-table">
+            <thead>
+                <tr>
+                    <th>Career Requirement</th>
+                    <th>My Current Capability</th>
+                    <th>Evidence</th>
+                    <th>Gap</th>
+                    <th>Improvement Needed</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Programming -->
+                <tr>
+                    <td><strong>Programming</strong></td>
+                    <td>Intermediate</td>
+                    <td>Programming courses and university coursework.</td>
+                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                    <td>Learn security scripting and how to write secure code (e.g., input validation).</td>
+                </tr>
+                
+                <!-- Database Knowledge -->
+                <tr>
+                    <td><strong>Database Knowledge</strong></td>
+                    <td>Intermediate</td>
+                    <td>Database design coursework and building simple CRUD applications.</td>
+                    <td><span class="gap-tag gap-moderate">Moderate</span></td>
+                    <td>Learn database security, SQL injection prevention (Parameterized queries), and data encryption.</td>
+                </tr>
+                
+                <!-- Software Development -->
+                <tr>
+                    <td><strong>Software Development</strong></td>
+                    <td>Intermediate</td>
+                    <td>Building academic projects and a personal portfolio website.</td>
+                    <td><span class="gap-tag gap-moderate">Moderate</span></td>
+                    <td>Integrate secure development life cycle (SDLC) practices into my projects.</td>
+                </tr>
+                
+                <!-- Problem Solving -->
+                <tr>
+                    <td><strong>Problem Solving</strong></td>
+                    <td>Advanced</td>
+                    <td>Debugging code, fixing logic errors, and completing complex assignments.</td>
+                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                    <td>Apply problem-solving specifically to threat modeling and vulnerability remediation.</td>
+                </tr>
+
+                <!-- Teamwork -->
+                <tr>
+                    <td><strong>Teamwork</strong></td>
+                    <td>Advanced</td>
+                    <td>Group projects, collaborating with peers on software assignments.</td>
+                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                    <td>Practice working in agile teams and participate in secure code reviews.</td>
+                </tr>
+
+                <!-- Communication -->
+                <tr>
+                    <td><strong>Communication</strong></td>
+                    <td>Intermediate</td>
+                    <td>Presenting project outcomes and writing technical reports.</td>
+                    <td><span class="gap-tag gap-moderate">Moderate</span></td>
+                    <td>Learn to communicate technical security risks to non-technical stakeholders.</td>
+                </tr>
+
+                <!-- Basic Networking -->
+                <tr>
+                    <td><strong>Basic Networking</strong></td>
+                    <td>Beginner</td>
+                    <td>Basic understanding of how the internet and web requests work.</td>
+                    <td><span class="gap-tag gap-significant">Significant</span></td>
+                    <td>Study network protocols (HTTP/HTTPS, TCP/IP) and understand how to secure API communications.</td>
+                </tr>
+
+                <!-- Critical Thinking -->
+                <tr>
+                    <td><strong>Critical Thinking</strong></td>
+                    <td>Advanced</td>
+                    <td>Analyzing system requirements and breaking down complex problems.</td>
+                    <td><span class="gap-tag gap-minor">Minor</span></td>
+                    <td>Develop an "adversarial mindset" &mdash; thinking like a hacker to find weaknesses in code.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<!-- REFLECTION ON GAPS -->
+<section class="content-section">
+    <h2>My Key Takeaways</h2>
+    
+    <div class="highlight-panel">
+        <h3>Where I Am Strong</h3>
+        <p>
+            My strongest areas are foundational: problem solving, critical thinking, and teamwork. Because software development requires continuous debugging and logical thought, my academic training in these areas gives me a strong base. My ability to work with others will also help me integrate into a development team.
+        </p>
+    </div>
+
+    <div class="info-card" style="margin-top: 25px;">
+        <h3>My Most Important Competency Gap</h3>
+        <p>
+            Looking at the table, my most significant gap is in <strong>Basic Networking</strong> and <strong>Database Security</strong>. While I know how to write code and build basic database features, I lack deep knowledge of how applications communicate over a network and how attackers exploit databases (like SQL injection). 
+        </p>
+        <p>
+            As a future Secure Software Developer, this is critical. If I do not understand how networks and databases are attacked, I cannot write code that protects them. I plan to prioritise these areas in my personal development plan.
+        </p>
+    </div>
+</section>
+
+<!-- NEXT PAGE LINK -->
+<section class="content-section">
+    <h2>Continue Exploring</h2>
+    <div class="page-actions">
+        <a href="future.html" class="btn btn-secondary">← Back to Future Prospects</a>
+        <a href="development.html" class="btn">Next: Development Plan →</a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+        <p>BTAL24081504 NUR IZZATI BINTI ZAHRUL | Individual E-Portfolio</p>
+    </footer>
+
+</body>
+</html>
